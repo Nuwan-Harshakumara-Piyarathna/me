@@ -7,7 +7,7 @@ import { map } from 'rxjs/operators'
   providedIn: 'root'
 })
 export class ContactService {
-
+  test = "How r u?";
   constructor(private http: HttpClient) { }
 
   httpGet(url) {
