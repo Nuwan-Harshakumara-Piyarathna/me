@@ -11,7 +11,7 @@ export class HomeOneComponent implements OnInit {
 
   FormData: FormGroup;
 
-  constructor(private builder: FormBuilder, private contact: ContactService) { }
+  constructor(private builder: FormBuilder, private http: ContactService) { }
 
   ngOnInit() {
     this.FormData = this.builder.group({
@@ -22,14 +22,23 @@ export class HomeOneComponent implements OnInit {
 
   onSubmit(FormData) {
     console.log('FormData = ',FormData)
-    this.contact.PostMessage(FormData)
-      .subscribe(response => {
-        location.href = 'https://mailthis.to/confirm'
-        console.log(response)
-      }, error => {
-        console.warn(error.responseText)
-        console.log({ error })
-      })
+    
+    this.http.sendEmail("https://nuwan-me.herokuapp.com/sendmail", FormData).subscribe(
+      data => {
+        let res:any = data; 
+        console.log(
+          `👏 > 👏 > 👏 > 👏 ${FormData.name} is successfully register and mail has been sent and the message id is ${res.messageId}`
+        );
+      },
+      err => {
+        console.log(err);
+        // this.loading = false;
+        // this.buttionText = "Submit";
+      },() => {
+        // this.loading = false;
+        // this.buttionText = "Submit";
+      }
+    );
   }
 
 }

@@ -7,25 +7,18 @@ import { map } from 'rxjs/operators'
   providedIn: 'root'
 })
 export class ContactService {
-  private mailApi = 'https://mailthis.to/nuwan.harshamatrix@gmail.com'
 
   constructor(private http: HttpClient) { }
 
-  PostMessage(input: any) {
-    return this.http.post(this.mailApi, input, { responseType: 'text' })
-      .pipe(
-        map(
-          (response) => {
-            if (response) {
-              return response;
-            }else{
-              return null;
-            }
-          },
-          (error: any) => {
-            return error;
-          }
-        )
-      )
+  httpGet(url) {
+    return this.http.get(url);
+  }
+  
+  httpPost(url, {}) {
+    return this.http.post(url, { name: "Subrat" });
+  }
+
+  sendEmail(url, data) {
+    return this.http.post(url, data);
   }
 }
