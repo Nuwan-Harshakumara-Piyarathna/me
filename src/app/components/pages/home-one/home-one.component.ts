@@ -26,9 +26,6 @@ export class HomeOneComponent implements OnInit {
     this.http.sendEmail("https://nuwan-me.herokuapp.com/sendmail", FormData).subscribe(
       data => {
         let res:any = data; 
-        // console.log(
-          // `👏 > 👏 > 👏 > 👏 ${FormData.name} is successfully register and mail has been sent and the message id is ${res.messageId}`
-        // );
       },
       err => {
         console.log(err);
