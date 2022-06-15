@@ -997,7 +997,7 @@ Main Banner CSS
         margin-bottom: 15px;
         font: {
             weight: 500;
-            size: 24px;
+            size: 40px;
         };
     }
     h1 {
@@ -1043,7 +1043,7 @@ Main Banner CSS
     }
     h1 {
         color: $black-color;
-        margin-bottom: 28px;
+        margin-bottom: 35px;
         line-height: 1;
         font: {
             size: 110px;
@@ -3069,7 +3069,7 @@ Feeback CSS
     position: relative;
     z-index: 1;
     background: {
-        image: url(assets/img/feedback-bg.jpg);
+        image: url(assets/images/recommendations/feedback-bg.jpg);
         position: center center;
         size: cover;
         repeat: no-repeat;
