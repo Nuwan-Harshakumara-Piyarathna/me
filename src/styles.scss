@@ -1005,7 +1005,7 @@ Main Banner CSS
         margin-bottom: -10px;
         line-height: 1;
         font: {
-            size: 102px;
+            size: 92px;
             weight: 100;
             family: $font-family2;
         };
@@ -1014,7 +1014,7 @@ Main Banner CSS
         color: $black-color;
         margin-bottom: 0;
         font: {
-            size: 28px;
+            size: 40px;
             weight: 600;
             family: $font-family1;
         };
@@ -3071,7 +3071,7 @@ Feeback CSS
     background: {
         image: url(assets/images/recommendations/feedback-bg.jpg);
         position: center center;
-        size: cover;
+        size: 100%;
         repeat: no-repeat;
     };
     &::before {
