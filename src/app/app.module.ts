@@ -31,6 +31,7 @@ import { DeliverooComponent } from './components/pages/projects/deliveroo/delive
 import { AttendancesystemComponent } from './components/pages/projects/attendancesystem/attendancesystem.component';
 import { InventorysystemComponent } from './components/pages/projects/inventorysystem/inventorysystem.component';
 import {ContactService} from './contact.service';
+import { SmartnpkComponent } from './components/pages/projects/smartnpk/smartnpk.component';
 
 @NgModule({
     declarations: [
@@ -59,6 +60,7 @@ import {ContactService} from './contact.service';
         DeliverooComponent,
         AttendancesystemComponent,
         InventorysystemComponent,
+        SmartnpkComponent,
     ],
     imports: [BrowserModule, AppRoutingModule, FontAwesomeModule, ReactiveFormsModule,HttpClientModule],
     providers: [ContactService],

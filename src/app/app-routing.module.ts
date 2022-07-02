@@ -22,6 +22,7 @@ import { NosmokingComponent } from "./components/pages/projects/nosmoking/nosmok
 import { DeliverooComponent } from "./components/pages/projects/deliveroo/deliveroo.component";
 import { InventorysystemComponent } from "./components/pages/projects/inventorysystem/inventorysystem.component";
 import { AttendancesystemComponent } from "./components/pages/projects/attendancesystem/attendancesystem.component";
+import { SmartnpkComponent } from "./components/pages/projects/smartnpk/smartnpk.component";
 
 const routes: Routes = [
     { path: "", component: HomeOneComponent },
@@ -46,6 +47,8 @@ const routes: Routes = [
     { path: "deliveroo", component: DeliverooComponent},
     { path: "attendancesystem", component: AttendancesystemComponent},
     { path: "inventorysystem", component: InventorysystemComponent},
+    { path: "smartnpk", component: SmartnpkComponent},
+
 
 ];
 
